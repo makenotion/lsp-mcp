@@ -15,6 +15,9 @@ const toolBlacklist = [
   // Useless for MCP?
   "client/registerCapability",
   "client/unregisterCapability",
+
+  // Lets the server run arbitrary commands
+  "workspace/executeCommand",
 ];
 
 export interface LSPMethods {
